@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8">
     <title>データ編集</title>
-    <link rel="stylesheet" href="/static/markdown7.css" type="text/css" />
+    <link rel="stylesheet" href="./static/markdown7.css" type="text/css" />
   </head>
   <body>
     <h2>データの編集</h2>
     <p>
       {% for item in data %}
-      <form action="/updated">
+      <form action="./updated">
         id
         {{item[0]}}
         <label>

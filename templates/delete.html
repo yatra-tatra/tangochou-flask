@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8">
     <title>データ削除</title>
-    <link rel="stylesheet" href="/static/markdown7.css" type="text/css" />
+    <link rel="stylesheet" href="./static/markdown7.css" type="text/css" />
   </head>
   <body>
     <h2>データの削除</h2>
     <p>
       {% for item in data %}
-      <form action="/deleted">
+      <form action="./deleted">
         id：{{item[0]}}
         単語：{{item[1]}}
         意味：{{item[2]}}
