@@ -1,12 +1,16 @@
+import os
 import sqlite3
 from flask import Flask,render_template,request,g
 
 app = Flask(__name__)
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATABASE = os.path.join(BASE_DIR, 'data.db')
+
 def get_db():
     if 'db' not in g:
         # データベースへの接続をFlaskのグローバル変数に保存
-        g.db = sqlite3.connect('data.db')
+        g.db = sqlite3.connect(DATABASE)
     return g.db
 
 @app.route('/')
